@@ -1,7 +1,7 @@
 # The Team
 
 ## Srajan Dube
-[[https://user-images.githubusercontent.com/64753662/233211679-48a9c388-cb24-4979-8e6c-413e935a0350.jpg|width=1px)]]
+![Srajan](https://user-images.githubusercontent.com/64753662/233211679-48a9c388-cb24-4979-8e6c-413e935a0350.jpg)
 
 
 
