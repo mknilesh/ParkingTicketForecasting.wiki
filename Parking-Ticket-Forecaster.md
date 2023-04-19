@@ -1,1 +1,5 @@
-Srajan Dube, Katherine Lang, Nilesh Manivannan
+# The Team
+
+Srajan Dube
+
+, Katherine Lang, Nilesh Manivannan
