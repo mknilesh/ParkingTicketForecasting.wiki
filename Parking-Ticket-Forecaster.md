@@ -17,7 +17,7 @@ The deficiencies of urban parking systems have only been exacerbated by increase
 [Software.tar.gz](https://github.com/mknilesh/ParkingTicketForecasting/files/11288517/Software.tar.gz)
 
 The following Tar Ball only contains the necessary files to run our application. All files (such as data processing and data cleaning) can be found at https://github.com/mknilesh/ParkingTicketForecasting
-If it's easier to access, the files contained in the tar ball are also accessible on the github under src/Software.
+If it's easier to access, the files contained in the tar ball are also accessible on the github repository under src/Software.
 
 # Project Report 
 Here is our final write-up for the project:
